@@ -5,6 +5,9 @@ Create the branch on your local machine and switch in this branch :
 safe branch merge to master:
 
 `git checkout master`
+
 `git pull origin master`
+
 `git merge test`
+
 `git push origin master`
