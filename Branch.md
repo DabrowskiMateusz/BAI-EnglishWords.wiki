@@ -8,6 +8,6 @@ safe branch merge to master:
 
 `git pull origin master`
 
-`git merge test`
+`git merge [branchname]`
 
 `git push origin master`
